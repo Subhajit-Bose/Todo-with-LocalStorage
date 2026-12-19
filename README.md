@@ -42,15 +42,17 @@ screenshots/
 
 index.html
 package.json
+```
 
 ## 🚀 Getting Started
 
+```
 git clone <your-repository-url>
 cd react-todo-app
 npm install
 npm run dev
 npm run build
-
+```
 ## ⚙️ How It Works
 
 ### 1. State Management
@@ -103,20 +105,3 @@ Two `useEffect` hooks handle persistence:
 - Array Methods (`map`, `filter`)
 - Spread Operator
 - Local Storage API
-
-## **🔮 Future Improvements**
-
-- Search and filter tasks.
-- Task priorities and due dates.
-- Dark/light theme.
-- Drag-and-drop ordering.
-- Backend integration.
-- User authentication.
-
-## **📄 License**
-
-This project is available under the MIT License (add a `LICENSE` file to the repository if applicable).
-
----
-
-**Built with ❤️ using React and Tailwind CSS.**
